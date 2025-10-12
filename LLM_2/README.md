@@ -103,7 +103,7 @@ You: exit
 Goodbye\!
 ```
 
-### ** 🖥️ Command Line Arguments**
+### **🖥️ Command Line Arguments**
 
 You can customize the RAG behavior and models using these arguments:
 
