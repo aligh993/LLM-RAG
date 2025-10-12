@@ -29,8 +29,8 @@ A professional, enhanced **Retrieval-Augmented Generation (RAG) chatbot** built 
 1.  **Clone the repository** and navigate to the project directory.
 
     ```bash
-    git clone <your-repository-url>
-    cd <your-project-folder>
+    git clone https://github.com/aligh993/LLM-RAG.git
+    cd LLM_2
     ```
 
 2.  **Create a virtual environment** (recommended):
@@ -103,7 +103,7 @@ You: exit
 Goodbye\!
 ```
 
-### **Command Line Arguments**
+### ** 🖥️ Command Line Arguments**
 
 You can customize the RAG behavior and models using these arguments:
 
@@ -132,7 +132,7 @@ The RAG pipeline is implemented with a focus on maximizing retrieval accuracy:
 
 ## **🤝 Contributing**
 
-We welcome contributions\! Please feel free to open an issue for bug reports or feature requests, or submit a pull request with improvements.
+I welcome contributions\! Please feel free to open an issue for bug reports or feature requests, or submit a pull request with improvements.
 
 ## **📝 License**
 

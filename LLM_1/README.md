@@ -1,12 +1,12 @@
-# **Multilingual RAG Agent (English & Persian)**
+# 🧠 Multilingual RAG Agent (English & Persian)
 
-## **1\. Overview**
+## **1\. ▶️ Overview**
 
 This project implements a sophisticated, multilingual Retrieval-Augmented Generation (RAG) agent that understands and responds in both English and Persian. The agent is designed to be "smart" by incorporating conversation memory and a degree of self-awareness, allowing it to provide contextually relevant and accurate answers based on a provided knowledge base.
 
 It leverages state-of-the-art Natural Language Processing (NLP) techniques, including vector embeddings for efficient document retrieval and a Large Language Model (LLM) for generating human-like responses.
 
-## **2\. Core Features**
+## **2\. ✨ Core Features**
 
 * **Multilingual Support**: Fully functional in both English and Persian. The agent automatically detects the query language and responds accordingly.  
 * **Retrieval-Augmented Generation (RAG)**: The agent doesn't rely solely on its pre-trained knowledge. It first retrieves relevant information from a specified document set (your knowledge base) and uses that context to formulate a factually grounded response.  
@@ -16,7 +16,7 @@ It leverages state-of-the-art Natural Language Processing (NLP) techniques, incl
 * **Efficient Search**: Utilizes FAISS (Facebook AI Similarity Search) for fast and scalable semantic search over a large number of documents.  
 * **Cross-lingual Retrieval**: The agent can retrieve relevant English documents even when the query is in Persian, and vice versa (depending on the quality of the multilingual embedding model).
 
-## **3\. How It Works**
+## **3\. ℹ️ How It Works**
 
 The agent's workflow is divided into two main phases: **Indexing** and **Inference**.
 
@@ -41,7 +41,7 @@ The agent's workflow is divided into two main phases: **Indexing** and **Inferen
 6. **Generate Response**: The augmented prompt is sent to the LLM, which generates a comprehensive and context-aware response in the detected language.  
 7. **Update Memory**: The new query and its response are added to the agent's conversation memory.
 
-## **4\. Technology Stack**
+## **4\. ⚙️ Technology Stack**
 
 * **Python 3.8+**  
 * **PyTorch**: For deep learning model inference.  
@@ -50,37 +50,47 @@ The agent's workflow is divided into two main phases: **Indexing** and **Inferen
 * **FAISS-CPU**: For efficient vector storage and similarity search.  
 * **LangDetect**: For simple and fast language detection.
 
-## **5\. Setup and Installation**
+## **5\. 🛠️ Setup and Installation**
 
 1. **Clone the repository:**  
-   git clone \<repository-url\>  
-   cd \<repository-directory\>
+   ```bash
+   git clone https://github.com/aligh993/LLM-RAG.git
+   cd LLM_1
+   ```
 
 2. **Create a virtual environment (recommended):**  
+   ```bash
    python \-m venv venv  
    source venv/bin/activate  \# On Windows: venv\\Scripts\\activate
+   ```
 
 3. **Install the required packages:**  
+   ```bash
    pip install \-r requirements.txt
-
-   *Note: The requirements.txt file should contain:*  
+   ```
+   
+   *Note: The `requirements.txt` file contain:*  
+   ```text
    torch  
    transformers  
    langchain  
    sentence-transformers  
    faiss-cpu  
    langdetect
+   ```
 
 4. **Prepare your knowledge base:**  
    * Create a directory (e.g., knowledge\_base).  
    * Place your .txt files (in English or Persian) inside this directory.
 
-## **6\. How to Run the Agent**
+## **6\. 🚀 How to Run the Agent**
 
 You can interact with the agent via the command line.
 
 1. **Run the main Python script:**  
+   ```bash
    python multilingual\_rag\_agent.py
+   ```
 
 2. **Interact with the agent:**  
    * The script will first index the documents from your knowledge base.  
@@ -90,7 +100,7 @@ You can interact with the agent via the command line.
    * To reset the conversation memory, type reset.  
    * To quit the session, type exit.
 
-## **7\. Example Interaction**
+## **7\. ☑️ Example Interaction**
 
 **Knowledge Base Contains:** solar\_system\_en.txt, solar\_system\_fa.txt
 
@@ -117,3 +127,11 @@ Goodbye\!
 
 This example showcases the agent's ability to handle multilingual queries, maintain context, and cite its sources, demonstrating a truly smart and interactive experience.
 ```
+
+## **🤝 Contributing**
+
+I welcome contributions\! Please feel free to open an issue for bug reports or feature requests, or submit a pull request with improvements.
+
+## **📝 License**
+
+This project is licensed under the **MIT License**.
